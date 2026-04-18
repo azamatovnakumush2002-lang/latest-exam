@@ -1,0 +1,312 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+button {
+    cursor: pointer;
+}
+
+.bigdiv {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #1e1e2f, #2b2b45);
+    color: rgb(222, 219, 41);
+}
+
+/* container */
+.container {
+    width: 100%;
+    max-width: 1700px;
+    margin-inline: auto;
+    padding-block: 50px;
+}
+
+.userlist {
+    margin-top: 0;
+    font-size: 50px;
+    text-align: center;
+    color: rgb(230, 226, 13);
+    margin-bottom: 50px;
+}
+
+/* all inputs */
+.main-input-div {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* search input */
+.search {
+    outline: none;
+    border: none;
+    border-bottom: 2px solid rgb(230, 226, 13);
+    font-size: 20px;
+    background: inherit;
+    color: white;
+    padding-bottom: 10px;
+}
+
+/* country select */
+.country {
+    outline: none;
+    border: none;
+    border-bottom: 2px solid rgb(230, 226, 13);
+    font-size: 20px;
+    background: inherit;
+    color: white;
+    padding-bottom: 10px;
+}
+
+/* age inputs */
+.age-input {
+    display: flex;
+    gap: 30px;
+}
+
+.age {
+    outline: none;
+    border: none;
+    border-bottom: 2px solid rgb(230, 226, 13);
+    font-size: 20px;
+    background: inherit;
+    color: white;
+    padding-bottom: 10px;
+}
+
+/* last 3 inputs */
+.inputs {
+    display: flex;
+    gap: 30px;
+}
+
+/* filter button */
+.filter-btn {
+    padding: 8px 20px;
+    font-size: 20px;
+    border-radius: 5px;
+    color: rgb(230, 226, 13);
+    background-color: inherit;
+    border: 2px solid rgb(230, 226, 13);
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.filter-btn:hover {
+    background-color: rgb(230, 226, 13);
+    color: #1e1e2f;
+    transform: translateY(-2px);
+}
+
+/* body table */
+.table {
+    font-size: 20px;
+    border: 1px solid rgb(242, 249, 41);
+    width: 100%;
+    text-align: center;
+    margin-block: 50px;
+    border-collapse: collapse;
+}
+
+thead {
+    font-size: 25px;
+    background-color: #e9c229;
+    color: #1e1e2f;
+}
+
+.table th,
+.table td {
+    padding: 12px;
+    text-align: center;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid #e9c229;
+}
+
+/* pagination button */
+/* .pgbtn {
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: black;
+    background-color: rgb(230, 226, 13);
+    transition: all 0.3s ease;
+    border: none;
+    outline: none;
+}
+
+.pgbtn:hover {
+    background-color: inherit;
+    color: rgb(230, 226, 13);
+    border: 1px solid rgb(230, 226, 13);
+    transform: translateY(-2px);
+}
+
+.btn {
+    padding: 5px 15px;
+    font-size: 20px;
+    border-radius: 5px;
+    color: rgb(230, 226, 13);
+    background-color: inherit;
+    border: 2px solid rgb(230, 226, 13);
+    transition: all 0.3s ease;
+    outline: none;
+
+}
+
+.btn:hover {
+    background-color: rgb(230, 226, 13);
+    color: #1e1e2f;
+    transform: translateY(-2px);
+} */
+
+.age-qator {
+    display: table-cell;
+}
+
+.strelka-button {
+    font-size: 20px;
+    border: none;
+    outline: none;
+    background-color: inherit;
+}
+
+/* planshet versiya */
+@media (max-width:960px) {
+    .container {
+        max-width: 960px;
+        padding: 30px;
+    }
+
+    .userlist {
+        font-size: 30px;
+        margin-bottom: 20px;
+    }
+
+    .search {
+        font-size: 10px;
+        padding-bottom: 5px;
+    }
+
+    .country {
+        font-size: 10px;
+        padding-bottom: 5px;
+    }
+
+    .age-input {
+        gap: 30px;
+    }
+
+    .age {
+        font-size: 10px;
+        padding-bottom: 5px;
+    }
+
+    .inputs {
+        gap: 30px;
+    }
+
+    .filter-btn {
+        padding: 5px 10px;
+        font-size: 10px;
+    }
+
+    .table {
+        font-size: 12px;
+        margin-block: 30px;
+    }
+
+    .table th,
+    .table td {
+        padding: 8px;
+    }
+
+    .pgbtn {
+        padding: 5px;
+        font-size: 10px;
+    }
+
+    .btn {
+        padding: 3px 8px;
+        font-size: 10px;
+    }
+}
+
+/* telefon versiya */
+@media (max-width:570px) {
+    .container {
+        max-width: 570px;
+        padding: 20px;
+    }
+
+    .userlist {
+        font-size: 30px;
+        margin-bottom: 30px;
+    }
+
+    .search {
+        font-size: 10px;
+        padding-bottom: 5px;
+    }
+
+    .country {
+        font-size: 10px;
+        padding-bottom: 5px;
+    }
+
+    .age-input {
+        gap: 5px;
+    }
+
+    .imgandname {
+        margin-top: 10px;
+    }
+
+    .avatar-img {
+        display: none;
+    }
+
+    .age {
+        font-size: 10px;
+        padding-bottom: 5px;
+    }
+
+    .inputs {
+        gap: 5px;
+    }
+
+    .filter-btn {
+        padding: 5px 10px;
+        font-size: 10px;
+    }
+
+    .table {
+        font-size: 10px;
+        margin-block: 20px;
+    }
+
+    thead {
+        font-size: 10px;
+    }
+
+    .table th,
+    .table td {
+        padding: 4px;
+    }
+
+    .pagination {
+        display: flex;
+        justify-content: end;
+    }
+
+    .pgbtn {
+        padding: 2px 7px;
+        border-radius: 5px;
+    }
+
+    .btn {
+        padding: 3px 10px;
+        font-size: 10px;
+    }
+}
