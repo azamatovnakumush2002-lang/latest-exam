@@ -21,7 +21,7 @@ const Body = ({ users }) => {
     };
     return (
         <div>
-            <table className='table'>
+            <table style={{ borderRadius: "30px" }} className='table'>
                 <thead>
                     <tr>
                         <th>User</th>

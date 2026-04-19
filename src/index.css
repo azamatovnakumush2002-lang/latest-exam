@@ -111,7 +111,7 @@ button {
 
 thead {
     font-size: 25px;
-    background-color: #e9c229;
+    background-color: #c7a51e;
     color: #1e1e2f;
 }
 
@@ -126,7 +126,7 @@ thead {
 }
 
 /* pagination button */
-/* .pgbtn {
+.pgbtn {
     padding: 5px 10px;
     border-radius: 5px;
     color: black;
@@ -159,7 +159,7 @@ thead {
     background-color: rgb(230, 226, 13);
     color: #1e1e2f;
     transform: translateY(-2px);
-} */
+}
 
 .age-qator {
     display: table-cell;
@@ -233,7 +233,7 @@ thead {
     }
 }
 
-/* telefon versiya */
+/* phone version */
 @media (max-width:570px) {
     .container {
         max-width: 570px;
